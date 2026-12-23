@@ -1,0 +1,21 @@
+[project]
+name = "quadrl"
+version = "0.1.0"
+description = "Robust quadrotor control: PPO with domain randomisation against tuned LQR"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "torch", "matplotlib"]
+
+[tool.setuptools]
+packages = ["quadrl"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["B905"]
