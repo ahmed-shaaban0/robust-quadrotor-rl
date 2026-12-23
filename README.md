@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/ahmed-shaaban0/robust-quadrotor-rl/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmed-shaaban0/robust-quadrotor-rl/actions/workflows/tests.yml)
 
+*Self-study project, December 2026. The code was written with an AI coding assistant.*
+
 Does a learned controller survive a wrong mass, wind, slow motors and a weak rotor better than a classical one that was tuned for the same conditions?
 
 Everything is written from scratch in PyTorch: a batched planar quadrotor, PPO, and LQR baselines with and without integral action.
